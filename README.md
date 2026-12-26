@@ -1,7 +1,5 @@
 # Aditya Kadam
 
-I build machine learning, AI agent and data analytics projects. Below are the ones I'm most proud of, followed by the rest of my work.
-
 ## Featured work
 
 **1. Sourcewright: AI Research Agent** · [Code](https://github.com/1adityakadam/sourcewright) · [Live demo](https://sourcewright.onrender.com/)
